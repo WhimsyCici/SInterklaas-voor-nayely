@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brief van Sinterklaas voor Nayely</title>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Pirata+One&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#9e1b1b;--gold:#e0b24a;--ink:#3b2410;--paper:#f3e2b8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#2a0707}
+body{min-height:100vh;background:radial-gradient(circle at 50% 0,#7d1717,#2a0707 75%) fixed;color:var(--ink);font-family:'IM Fell English',Georgia,serif;padding:24px 12px 60px;overflow-x:hidden}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{text-align:center;color:var(--gold)}
+header h1{font:400 clamp(30px,8vw,48px)/1.1 'Pirata One',serif}
+header p{font-style:italic;font-size:18px;margin-top:6px;color:#f6dfa8}
+.fall{position:fixed;top:-40px;pointer-events:none;animation:fall linear infinite;z-index:5}
+.nut{width:16px;height:13px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d69a55,#7a4318)}
+.star{color:var(--gold);font-size:18px}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+</style>
+<header><h1>Een brief uit Spanje!</h1><p>Speciaal voor Nayely</p></header>
+
+<style>
+.sky{position:fixed;inset:0;pointer-events:none;z-index:0}
+.sky i{position:absolute;width:4px;height:4px;border-radius:50%;background:#fff3b0;box-shadow:0 0 10px 3px #ffd86b;animation:twinkle 2s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.1;transform:scale(.4)}}
+header,main,.band{position:relative;z-index:1}
+header h1{text-shadow:0 0 18px #ffcf5a}
+.paper{animation:glow 3s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:inset 0 0 30px #8a5a2366,0 0 35px 8px #ffd86b99}}
+.band{display:flex;justify-content:center;gap:2px;max-width:560px;margin:22px auto 0}
+.band svg{width:25%;max-width:125px;overflow:visible;animation:dance .9s ease-in-out infinite alternate}
+.band svg:nth-child(even){animation-delay:-.9s}
+@keyframes dance{from{transform:translateY(0) rotate(-5deg)}to{transform:translateY(-12px) rotate(5deg)}}
+.cap{text-align:center;color:#f6dfa8;font-style:italic;font-size:18px;margin-top:12px;position:relative;z-index:1}
+.music{display:block;margin:14px auto 0;background:var(--gold);color:var(--ink);border:0;border-radius:30px;padding:12px 24px;font-size:18px;position:relative;z-index:1}
+.note,.spark{position:fixed;pointer-events:none;color:#ffe28a;font-size:26px;z-index:6;animation:up 1.8s ease-out forwards}
+@keyframes up{to{transform:translate(var(--x),-130px) rotate(30deg);opacity:0}}
+</style>
+<div class="sky" id="sky" aria-hidden="true"></div>
+<div class="band" id="band" role="img" aria-label="Vier dansende Pieten in een pietenband"></div>
+<p class="cap">De Pietenband speelt speciaal voor jou!</p>
+<button class="music" id="music" type="button">🎺 Speel, Pietenband!</button>
+
+<style>
+.scroll{max-width:560px;margin:22px auto 0;position:relative}
+.rod{height:34px;border-radius:17px;background:linear-gradient(#fbeecb,#d9bd80 55%,#a8854a);box-shadow:0 6px 12px #0007;position:relative;z-index:2}
+.rod::before,.rod::after{content:"";position:absolute;top:3px;width:20px;height:28px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe9a3,#b07d1c)}
+.rod::before{left:-9px}.rod::after{right:-9px}
+.roll{display:grid;grid-template-rows:0fr;transition:grid-template-rows 3.5s ease-in-out;margin:-6px 12px}
+.open .roll{grid-template-rows:1fr}
+.clip{overflow:hidden;min-height:0}
+.paper{background:radial-gradient(ellipse at center,var(--paper) 55%,#d8b97a);padding:36px 24px;font-size:20px;line-height:1.55;text-align:center;box-shadow:inset 0 0 30px #8a5a2366}
+.paper h2{font:400 34px 'Pirata One',serif;color:var(--red);margin-bottom:16px}
+.paper p{margin-bottom:16px}
+.riddle{border:3px double var(--red);border-radius:12px;padding:18px 12px;margin:24px 0;background:#fff6dc99;font-size:22px}
+.riddle h3{font:400 28px 'Pirata One',serif;color:var(--red);margin-bottom:10px}
+.sign{font:700 40px 'Dancing Script',cursive;color:var(--red)}
+button{font-family:'IM Fell English',Georgia,serif;cursor:pointer}
+.hint{background:var(--red);color:#fbeecb;border:2px solid var(--gold);border-radius:30px;padding:10px 20px;font-size:18px;margin-top:6px}
+#tip{margin:12px 0 0;font-style:italic}
+.seal{display:block;margin:34px auto 0;width:130px;height:130px;border-radius:50%;border:6px solid #7c1010;background:radial-gradient(circle at 35% 30%,#d93a2f,#851010);color:#ffe3a0;font-size:19px;box-shadow:0 8px 18px #0009;animation:pulse 1.4s ease-in-out infinite}
+.seal b{display:block;font:400 40px 'Pirata One',serif}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.open .seal{display:none}
+</style>
+<main class="scroll" id="scroll">
+  <div class="rod"></div>
+  <div class="roll" id="roll" inert><div class="clip"><article class="paper">
+    <h2>Lieve Nayely,</h2>
+    <p>Vanaf het dak keek een Piet vandaag naar beneden, en weet je wat hij zag? Een heel lief meisje in een prachtig <strong>blauw pietenpak</strong>!</p>
+    <p>Jij deelde <strong>chocoladelolly's</strong> en <strong>kruidnoten</strong> uit aan allemaal mensen op straat. Wat heb je dat geweldig gedaan! De mensen werden er heel blij van, en ik ook.</p>
+    <p>En de <strong>Pietenband</strong>! Die kreeg van jou ook chocoladelolly's. Ze werden zó vrolijk dat de trommelaar nu nóg steeds aan het trommelen is. Boem, boem, joepie!</p>
+    <p>Ik hoorde dat je aan het oefenen bent om ooit <strong>Hoofdpiet</strong> te worden. Nou, Hoofdpiet was diep onder de indruk. Hij zei: “Sinterklaas, ik moet goed mijn best gaan doen!”</p>
+    <p>Omdat jij zo lief bent en zo goed kunt delen, heb ik een verrassing voor je: een <strong>zak vol cadeautjes</strong>! Maar een echte Hoofdpiet moet hem zelf kunnen vinden…</p>
+    <section class="riddle">
+      <h3>Het Pietenraadsel</h3>
+      <p>Ik ga open en ik ga dicht,<br>soms is het donker, soms is het licht.<br>Komt er bezoek? Dan klinkt: <em>ding dong!</em><br>Ren maar naar mij toe met een sprong!<br><strong>Wat ben ik?</strong></p>
+      <button class="hint" id="hint" type="button">Help mij, Piet!</button>
+      <p id="tip" hidden>Door mij ga je naar buiten, met je jas en schoenen aan.</p>
+    </section>
+    <p>Veel plezier, lieve Nayely. Blijf maar zo lief als je bent!</p>
+    <p>Dikke pepernotengroetjes van</p>
+    <div class="sign">Sinterklaas</div>
+    <p style="margin-top:12px">P.S. Alle Pieten zwaaien naar je!</p>
+  </article></div></div>
+  <div class="rod"></div>
+  <button class="seal" id="seal" type="button"><b>S</b>Maak open!</button>
+</main>
+
+<script>
+for(let i=0;i<45;i++){const e=document.createElement('i');e.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${-Math.random()*2}s`;document.getElementById('sky').appendChild(e)}
+const drum='<ellipse cx="50" cy="105" rx="24" ry="8" fill="#fbeecb"/><path d="M26 105v20q24 14 48 0v-20q-24 14-48 0" fill="#c62828"/><path d="M28 108l11 22 11-18 11 18 11-22" stroke="#ffd86b" fill="none" stroke-width="2"/><path d="M22 85l18 18M78 85l-18 18" stroke="#8a5a23" stroke-width="4"/>',
+trumpet='<path d="M51 66L84 60V80L51 71Z" fill="#ffc93c"/><circle cx="58" cy="71" r="6" fill="#a9714b"/>',
+guitar='<path d="M55 100L88 68" stroke="#6b3d14" stroke-width="6"/><circle cx="48" cy="108" r="17" fill="#d58a35"/><circle cx="48" cy="108" r="5" fill="#3b2410"/>',
+tamb='<circle cx="82" cy="65" r="14" fill="#fbeecb" stroke="#ffc93c" stroke-width="5" stroke-dasharray="6 4"/>';
+[['#1e63c4','#ffc93c',drum],['#c62828','#2e8b57',trumpet],['#2e8b57','#c62828',guitar],['#7b3fa0','#ff8c1a',tamb]].forEach(([a,b,x])=>{document.getElementById('band').insertAdjacentHTML('beforeend',`<svg viewBox="0 0 100 160" aria-hidden="true"><path d="M36 125V150M64 125V150" stroke="${b}" stroke-width="12"/><path d="M27 152h18M57 152h18" stroke="#222" stroke-width="9" stroke-linecap="round"/><path d="M32 74H68L74 128H26Z" fill="${a}"/><path d="M33 80L18 98M67 80L82 76" stroke="${a}" stroke-width="10" stroke-linecap="round"/><circle cx="50" cy="54" r="21" fill="#a9714b"/><path d="M28 50Q26 22 52 26Q75 24 72 50Q50 34 28 50" fill="#2b180c"/><ellipse cx="50" cy="31" rx="27" ry="11" fill="${a}"/><path d="M62 25Q72 -8 96 6Q74 6 70 28" fill="${b}"/><circle cx="42" cy="53" r="3"/><circle cx="58" cy="53" r="3"/><path d="M41 63Q50 72 59 63" stroke="#4a1208" stroke-width="3" fill="none"/><path d="M30 75q7 12 13 2q7 12 14 0q7 10 13-2" fill="#fff"/>${x}</svg>`)});
+function pop(x,y,c,t){const e=document.createElement('span');e.className=c;e.textContent=t;e.setAttribute('aria-hidden','true');e.style.left=x+'px';e.style.top=y+'px';e.style.setProperty('--x',(Math.random()*120-60)+'px');document.body.appendChild(e);setTimeout(()=>e.remove(),1900)}
+addEventListener('pointerdown',ev=>{for(let i=0;i<5;i++)pop(ev.clientX+Math.random()*30-15,ev.clientY,'spark','✨')});
+let ac,busy=false;
+function play(){if(busy)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){return}busy=true;
+const n=[523,659,784,659,880,784,1047,0,880,784,659,587,659,784,523];
+n.forEach((f,i)=>{if(!f)return;const t=ac.currentTime+i*.25,o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(.25,t);g.gain.exponentialRampToValueAtTime(.001,t+.3);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.32);
+setTimeout(()=>{const r=document.getElementById('band').getBoundingClientRect();pop(r.left+Math.random()*r.width,r.top,'note',i%2?'♪':'♫')},i*250)});
+setTimeout(()=>busy=false,n.length*250+300)}
+document.getElementById('music').onclick=play;
+function rain(n){for(let i=0;i<n;i++){const e=document.createElement('span'),s=i%2;e.className='fall '+(s?'star':'nut');if(s)e.textContent='★';e.setAttribute('aria-hidden','true');e.style.left=Math.random()*96+'vw';e.style.animationDuration=5+Math.random()*5+'s';e.style.animationDelay=Math.random()*4+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),14000)}}
+document.getElementById('seal').onclick=()=>{document.getElementById('scroll').classList.add('open');document.getElementById('roll').inert=false;rain(36);play()};
+document.getElementById('hint').onclick=()=>{document.getElementById('tip').hidden=false};
+</script>
+</body>
+</html>
